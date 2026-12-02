@@ -1,0 +1,11 @@
+uni_start_stream <00x>
+  man_preset_title <"{{room}}">
+  man_preset_gid <{{gid}}>
+  uni_invoke_local <{{form}}>
+  var_number_set <A, 1>
+  var_number_save <A, 65537>
+  man_update_display
+  chat_room_open
+{{users}}
+  man_update_display
+uni_end_stream <00x>
